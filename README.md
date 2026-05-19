@@ -70,6 +70,7 @@ I'm passionate about building structured, scalable, and maintainable application
 **Other interests**
 - Figma (UI/UX design)
 - Kubernetes (DevOps basics)
+- Azure (Devops basics)
 
 ---
 
